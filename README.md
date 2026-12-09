@@ -43,7 +43,7 @@ python -m src.bronze.ingest_batch
 
 Exporta as 7 tabelas da fonte para `gs://<GCS_BUCKET>/bronze/<tabela>/data_ingestao=<data>/execucao=<id>/` em Parquet.
 
-Primeira execução (2026-12-09, execução `20261209T010548Z`): 7 tabelas, 6.138.177 linhas, 427,8 MB lidos no BigQuery, 9,9 s no total. Log completo com os IDs dos jobs: [`evidencias/bronze_execucao_20261209T010548Z.log`](evidencias/bronze_execucao_20261209T010548Z.log).
+Primeira execução (2026-12-09, execução `20261209T010548Z`): 7 tabelas, 6.138.097 linhas, 427,8 MB lidos no BigQuery, 9,9 s no total. Log completo com os IDs dos jobs: [`evidencias/bronze_execucao_20261209T010548Z.log`](evidencias/bronze_execucao_20261209T010548Z.log).
 
 *Demais etapas: a escrever.*
 
