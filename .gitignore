@@ -1,0 +1,24 @@
+# Credenciais e configuração local: nunca versionar
+.env
+*.json.key
+*-key.json
+credentials*.json
+service-account*.json
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Dados baixados localmente (os dados oficiais ficam na nuvem)
+data/
+*.parquet
+*.csv
+
+# Sistema
+.DS_Store
+desktop.ini
+Thumbs.db
