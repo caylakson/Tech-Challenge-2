@@ -18,9 +18,9 @@ Tech Challenge da Fase 2 da pós-graduação FIAP POSTECH AI Scientist.
 | Ferramenta | Uso | Status |
 |---|---|---|
 | Google Cloud (GCP) | Nuvem do projeto | Implementado |
-| BigQuery | Fonte (Base dos Dados) e exportação para a Bronze | Em implementação |
+| BigQuery | Fonte (Base dos Dados) e exportação para a Bronze | Implementado |
 | BigQuery | Camadas Silver e Gold | Planejado |
-| Cloud Storage | Camada Bronze em Parquet | Em implementação |
+| Cloud Storage | Camada Bronze em Parquet | Implementado |
 | Pub/Sub | Ingestão streaming | Planejado |
 
 ## Como executar
@@ -42,6 +42,8 @@ python -m src.bronze.ingest_batch
 ```
 
 Exporta as 7 tabelas da fonte para `gs://<GCS_BUCKET>/bronze/<tabela>/data_ingestao=<data>/execucao=<id>/` em Parquet.
+
+Primeira execução (2026-12-09, execução `20261209T010548Z`): 7 tabelas, 6.138.177 linhas, 427,8 MB lidos no BigQuery, 9,9 s no total. Log completo com os IDs dos jobs: [`evidencias/bronze_execucao_20261209T010548Z.log`](evidencias/bronze_execucao_20261209T010548Z.log).
 
 *Demais etapas: a escrever.*
 
